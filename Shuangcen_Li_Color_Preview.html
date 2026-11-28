@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shuangcen LI</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Shuangcen LI is a PhD candidate in Economics at the University of Tokyo. Research interests include international trade, production networks, and multinational production.">
+  <style>
+    :root { color-scheme:light; --ink:#322d2e; --muted:#6c6365; --accent:#602c38; --heading:#48222b; --line:#ddd2d5; --soft:#f1edee; }
+    * { box-sizing:border-box; }
+    [hidden] { display:none !important; }
+    html { scroll-behavior:smooth; scroll-padding-top:30px; }
+    body { margin:0; color:var(--ink); background:#fff; font:18px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+    a { color:var(--accent); text-underline-offset:4px; }
+    a:hover { color:var(--heading); }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; border-radius:2px; }
+    .wrap { max-width:1060px; padding:0 42px; margin:auto; }
+    .skip { position:absolute; left:15px; top:-80px; background:white; padding:12px; z-index:3; }
+    .skip:focus { top:8px; }
+    header { background:var(--soft); border-top:4px solid var(--accent); border-bottom:1px solid var(--line); }
+    .top { min-height:94px; display:flex; justify-content:space-between; align-items:center; gap:24px; }
+    .name,.name:hover { font:600 23px Georgia,"Times New Roman",serif; color:#000; text-decoration:none; white-space:nowrap; }
+    nav { display:flex; gap:29px; flex-wrap:wrap; }
+    nav a { font-size:16px; text-decoration:none; padding:5px 0; }
+    nav a:hover { text-decoration:underline; }
+    nav a[aria-current="page"] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:7px; }
+    .intro { padding:78px 0 72px; display:grid; grid-template-columns:280px minmax(0,1fr); gap:64px; align-items:start; }
+    .portrait { margin:5px 0 0; width:100%; }
+    .portrait img { display:block; width:100%; height:auto; }
+    .profile { min-width:0; }
+    h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; line-height:1.25; color:var(--heading); }
+    h1 { font-size:54px; letter-spacing:-1.2px; margin:0 0 22px; }
+    #intro-title { color:#000; }
+    .role { font-size:21px; line-height:1.55; margin:0 0 19px; }
+    .bio { margin:0; }
+    .advisor-name { white-space:nowrap; }
+    .contact { margin:23px 0 0; }
+    .contact a { display:inline-block; max-width:100%; overflow-wrap:anywhere; }
+    .profile-links { display:flex; flex-wrap:wrap; align-items:center; gap:10px 24px; margin-top:23px; }
+    .profile-links a { overflow-wrap:anywhere; }
+    .cv-link { font-weight:600; white-space:nowrap; }
+    .research-page,.teaching-page { padding:65px 0 72px; }
+    .research-page h1,.teaching-page h1 { font-size:38px; margin-bottom:36px; }
+    .research-body { max-width:740px; }
+    .research-group + .research-group { margin-top:36px; padding-top:28px; border-top:1px solid var(--line); }
+    .research-group > h2 { margin-bottom:20px; color:#722f46; }
+    .teaching-body { max-width:740px; }
+    .teaching-group + .teaching-group { margin-top:36px; padding-top:28px; border-top:1px solid var(--line); }
+    .teaching-group > h2 { margin-bottom:20px; color:#722f46; }
+    .teaching-entry h3 { font-size:24px; margin-bottom:10px; }
+    .teaching-entry p { margin:0; }
+    .teaching-entry .teaching-period { margin-top:6px; color:var(--muted); }
+    h2 { font-size:28px; margin:0; }
+    h3 { font-size:24px; margin:0 0 14px; }
+    p { margin:0 0 17px; }
+    .paper p { margin-bottom:0; }
+    .paper + .paper { margin-top:30px; }
+    .coauthors a { white-space:nowrap; }
+    .paper-status { color:var(--muted); font-size:16px; font-weight:normal; white-space:nowrap; }
+    .abstract-title { margin:20px 0 8px; color:var(--heading); font-size:18px; }
+    footer { min-height:90px; background:var(--soft); border-top:1px solid var(--line); }
+    @media(max-width:760px) {
+      .wrap { padding:0 24px; }
+      .top { min-height:110px; align-items:flex-start; justify-content:center; flex-direction:column; gap:12px; padding:19px 0; }
+      nav { gap:24px; }
+      .intro { grid-template-columns:1fr; gap:30px; padding:38px 0 44px; }
+      .portrait { width:220px; max-width:100%; margin:0; }
+      h1 { font-size:43px; }
+      .research-page,.teaching-page { padding:38px 0 44px; }
+      .research-page h1,.teaching-page h1 { font-size:34px; margin-bottom:28px; }
+      h3 { font-size:23px; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    @media print { .skip,nav,footer { display:none; } .wrap { max-width:none; padding:0; } .intro,.research-page,.teaching-page { padding:25px 0; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap top">
+      <a class="name" href="#home">Shuangcen LI (李双岑)</a>
+      <nav aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a><a href="#research">Research</a><a href="#teaching">Teaching</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="intro" id="home" data-page aria-labelledby="intro-title">
+      <figure class="portrait">
+        <img src="homepage-photo3.jpg" alt="Portrait of Shuangcen LI" width="1083" height="1485">
+      </figure>
+      <div class="profile">
+        <h1 id="intro-title">Shuangcen LI</h1>
+        <p class="role">PhD candidate in Economics<br>Graduate School of Economics, The University of Tokyo</p>
+        <p class="bio">I am supervised by <span class="advisor-name">Professor Taiji Furusawa</span>. My research interests lie in international trade, production networks, and multinational production.</p>
+        <p class="contact">Please feel free to contact me at <a href="mailto:shuangcen9171@g.ecc.u-tokyo.ac.jp">shuangcen9171@g.ecc.u-tokyo.ac.jp</a>.</p>
+        <div class="profile-links">
+          <a class="cv-link" href="Shuangcen_Li_CV.pdf" type="application/pdf" target="_blank" rel="noopener">CV (PDF)</a>
+        </div>
+      </div>
+    </section>
+    <section class="research-page" id="research" data-page aria-labelledby="research-title" hidden>
+      <h1 id="research-title">Research</h1>
+      <div class="research-body">
+        <section class="research-group" aria-labelledby="working-papers-title">
+          <h2 id="working-papers-title">Working Papers</h2>
+          <article class="paper">
+            <h3><strong>Learning to Make and Use Robots Through Trade and Multinational Production</strong> <span class="paper-status">(Draft coming soon)</span></h3>
+            <h4 class="abstract-title">Abstract</h4>
+            <p>I study how trade and multinational production shape countries’ capabilities to manufacture robots and integrate them into production. International data show that domestic robot density is positively associated with exposure to foreign robot use through multinational production, while the association through trade is not statistically significant. Motivated by these patterns, I develop a dynamic general equilibrium model in which robot manufacturing productivity improves through production experience and application knowledge accumulates through robot use. Multinational firms carry application knowledge abroad, while equipment trade connects robot production and use. I use the model to examine how barriers to multinational production affect these two dimensions of robot capability and their implications for welfare.</p>
+          </article>
+        </section>
+        <section class="research-group" aria-labelledby="publication-title">
+          <h2 id="publication-title">Publication</h2>
+          <article class="paper">
+            <h3><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/twec.70142?utm_source=chatgpt.com"><strong>Barriers and Bridges: The Trade, Productivity, and Welfare Effects of the Belt and Road Initiative</strong></a></h3>
+            <p><em>The World Economy</em>, 49(10), 2234–2254, 2026.</p>
+          </article>
+        </section>
+        <section class="research-group" aria-labelledby="work-in-progress-title">
+          <h2 id="work-in-progress-title">Work in Progress</h2>
+          <article class="paper">
+            <h3><strong>Keep or Sell? Trading Ideas amid a Trade War</strong></h3>
+            <p class="coauthors">(with <a href="https://haonanli-econ.github.io/">Haonan Li</a>, <a href="https://sites.google.com/view/pingting-song/">Pingting Song</a>, and <a href="https://www.qianxue-zhang.com/research">Qianxue Zhang</a>)</p>
+          </article>
+          <article class="paper">
+            <h3><strong>Beyond Direct Dependence: Oil Shocks and Japan’s Exposure through Global Production Networks</strong></h3>
+            <p class="coauthors">(with <a href="https://haonanli-econ.github.io/">Haonan Li</a> and Wenchuan Li)</p>
+          </article>
+        </section>
+      </div>
+    </section>
+    <section class="teaching-page" id="teaching" data-page aria-labelledby="teaching-title" hidden>
+      <h1 id="teaching-title">Teaching</h1>
+      <div class="teaching-body">
+        <section class="teaching-group" aria-labelledby="instructor-title">
+          <h2 id="instructor-title">Instructor</h2>
+          <article class="teaching-entry">
+            <h3><em>Practice Session for Macroeconomics for Public Policy</em></h3>
+            <p>Graduate School of Public Policy, The University of Tokyo</p>
+            <p class="teaching-period">Spring 2025, Spring 2026</p>
+          </article>
+        </section>
+        <section class="teaching-group" aria-labelledby="teaching-assistant-title">
+          <h2 id="teaching-assistant-title">Teaching Assistant</h2>
+          <article class="teaching-entry">
+            <h3><em>International Trade Policy / International Trade I</em></h3>
+            <p>The University of Tokyo</p>
+            <p class="teaching-period">2026</p>
+          </article>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer aria-hidden="true"></footer>
+
+<script>
+function showPage() {
+  var requestedPage = window.location.hash.slice(1);
+  var page = requestedPage === 'research' || requestedPage === 'teaching' ? requestedPage : 'home';
+  document.querySelectorAll('[data-page]').forEach(function(section) {
+    section.hidden = section.id !== page;
+  });
+  document.querySelectorAll('nav a').forEach(function(link) {
+    if (link.getAttribute('href') === '#' + page) {
+      link.setAttribute('aria-current', 'page');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  });
+}
+window.addEventListener('hashchange', showPage);
+showPage();
+
+</script>
+</body>
+</html>
+

@@ -1,0 +1,10 @@
+.DS_Store
+.tools/
+.vscode/
+__pycache__/
+*.pyc
+
+# Unused portrait versions stay local.
+/homepage.jpg
+/homepage-photo.jpg
+/homepage-photo2.jpg

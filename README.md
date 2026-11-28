@@ -1,2 +1,27 @@
-# Shuangcen1125.github.io
-Academic website of Shuangcen Li, PhD student in Economics at the University of Tokyo.
+# Academic website of Shuangcen LI
+
+Website: https://shuangcenli-econ.github.io/
+
+## 更新网页
+
+编辑 `Shuangcen_Li_Color_Preview.html`，保存后在本项目的 Terminal 中运行：
+
+```sh
+push
+```
+
+该命令会生成 GitHub Pages 使用的 `index.html`，提交网页源码及网页引用的照片、PDF 等文件，再推送到 `origin/main`。预览文件中的 `noindex` 标记会在生成发布页时移除。
+
+新开 Terminal 后即可使用 `push`。如果 Terminal 已经打开，先运行一次 `source ~/.zshrc`。该命令只在此项目目录及其子目录中生效。
+
+可选命令：
+
+```sh
+push "Update research papers"  # 指定提交说明
+push --check                   # 只生成并检查网页
+push --dry-run                 # 检查网页及 GitHub 推送权限，不发布
+```
+
+继续编辑原来的预览文件即可；`index.html` 是自动生成的。当前照片为 `homepage-photo3.jpg`。添加 CV 时，将 `Shuangcen_Li_CV.pdf` 放在项目根目录，下一次 `push` 会自动提交它。
+
+GitHub CLI 安装在本地的 `.tools/gh/bin/gh`，凭据使用系统安全存储；工具目录和未使用的照片版本不上传。
