@@ -25,3 +25,7 @@ push --dry-run                 # 检查网页及 GitHub 推送权限，不发布
 继续编辑原来的预览文件即可；`index.html` 是自动生成的。当前照片为 `homepage-photo3.jpg`。添加 CV 时，将 `Shuangcen_Li_CV.pdf` 放在项目根目录，下一次 `push` 会自动提交它。
 
 GitHub CLI 安装在本地的 `.tools/gh/bin/gh`，凭据使用系统安全存储；工具目录和未使用的照片版本不上传。
+
+## Google 网站归属验证
+
+首页源码的 `<head>` 已加入 Google Search Console 提供的 `google-site-verification` 标签。运行 `push` 会将该标签一起发布到首页，无需单独上传验证文件。部署完成后，在 Google Search Console 选择“HTML 标记”方式并点击“验证”。验证成功后也保留该标签。
