@@ -3,100 +3,101 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shuangcen Li | Economics</title>
-  <meta name="description" content="Shuangcen Li is a PhD student in Economics at the University of Tokyo. Research interests include international trade, production networks, and multinational production.">
+  <title>Shuangcen LI</title>
+  <meta name="description" content="Shuangcen LI is a PhD candidate in Economics at the University of Tokyo. Research interests include international trade, production networks, and multinational production.">
   <style>
-    :root { color-scheme: light; --ink:#243243; --muted:#62707e; --blue:#204f79; --line:#e1e7ec; --soft:#f5f8fa; }
+    :root { color-scheme:light; --ink:#322d2e; --muted:#6c6365; --accent:#602c38; --heading:#48222b; --line:#ddd2d5; --soft:#f1edee; }
     * { box-sizing:border-box; }
+    [hidden] { display:none !important; }
     html { scroll-behavior:smooth; scroll-padding-top:30px; }
-    body { margin:0; color:var(--ink); background:#fff; font:17px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
-    a { color:var(--blue); text-underline-offset:4px; }
-    a:hover { color:#102c45; }
-    a:focus-visible { outline:3px solid #4385bd; outline-offset:5px; border-radius:2px; }
+    body { margin:0; color:var(--ink); background:#fff; font:18px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+    a { color:var(--accent); text-underline-offset:4px; }
+    a:hover { color:var(--heading); }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; border-radius:2px; }
     .wrap { max-width:1060px; padding:0 42px; margin:auto; }
     .skip { position:absolute; left:15px; top:-80px; background:white; padding:12px; z-index:3; }
     .skip:focus { top:8px; }
-    header { border-bottom:1px solid var(--line); }
+    header { background:var(--soft); border-top:4px solid var(--accent); border-bottom:1px solid var(--line); }
     .top { min-height:94px; display:flex; justify-content:space-between; align-items:center; gap:24px; }
-    .name { font:600 23px Georgia,"Times New Roman",serif; color:var(--ink); text-decoration:none; white-space:nowrap; }
+    .name,.name:hover { font:600 23px Georgia,"Times New Roman",serif; color:#000; text-decoration:none; white-space:nowrap; }
     nav { display:flex; gap:29px; flex-wrap:wrap; }
-    nav a { font-size:15px; text-decoration:none; padding:5px 0; }
+    nav a { font-size:16px; text-decoration:none; padding:5px 0; }
     nav a:hover { text-decoration:underline; }
-    .intro { padding:78px 0 66px; display:grid; grid-template-columns:minmax(0,1fr) 232px; gap:64px; }
-    .eyebrow { color:var(--muted); font-size:14px; letter-spacing:.09em; text-transform:uppercase; margin:0 0 12px; }
-    h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; line-height:1.25; color:#20364a; }
-    h1 { font-size:54px; letter-spacing:-1.2px; margin:0 0 17px; }
-    .role { font-size:20px; line-height:1.55; margin:0 0 28px; }
-    .bio { max-width:630px; margin:0; }
-    aside { border-left:1px solid var(--line); padding:5px 0 0 27px; align-self:start; margin-top:9px; }
-    aside h2 { font-family:inherit; font-weight:600; font-size:15px; margin:0 0 13px; }
-    aside ul { list-style:none; margin:0; padding:0; color:var(--muted); font-size:15px; line-height:1.65; }
-    aside li { margin-bottom:11px; }
-    .place { margin-top:29px; font-size:14px; color:var(--muted); }
-    section.content { display:grid; grid-template-columns:175px minmax(0,1fr); gap:35px; border-top:1px solid var(--line); padding:43px 0 46px; }
+    nav a[aria-current="page"] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:7px; }
+    .intro { padding:78px 0 72px; display:grid; grid-template-columns:280px minmax(0,1fr); gap:64px; align-items:start; }
+    .portrait { margin:5px 0 0; width:100%; }
+    .portrait img { display:block; width:100%; height:auto; }
+    .profile { min-width:0; }
+    h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; line-height:1.25; color:var(--heading); }
+    h1 { font-size:54px; letter-spacing:-1.2px; margin:0 0 22px; }
+    #intro-title { color:#000; }
+    .role { font-size:21px; line-height:1.55; margin:0 0 19px; }
+    .bio { margin:0; }
+    .advisor-name { white-space:nowrap; }
+    .contact { margin:23px 0 0; }
+    .contact a { display:inline-block; max-width:100%; overflow-wrap:anywhere; }
+    .profile-links { display:flex; flex-wrap:wrap; align-items:center; gap:10px 24px; margin-top:23px; }
+    .profile-links a { overflow-wrap:anywhere; }
+    .cv-link { font-weight:600; white-space:nowrap; }
+    .research-page,.teaching-page { padding:65px 0 72px; }
+    .research-page h1,.teaching-page h1 { font-size:38px; margin-bottom:36px; }
+    .research-body { max-width:740px; }
+    .teaching-entry { max-width:740px; display:flex; justify-content:space-between; gap:24px; }
+    .teaching-entry h2 { font-size:24px; margin-bottom:8px; }
+    .teaching-entry p { margin:0; }
+    .teaching-period { color:var(--muted); white-space:nowrap; }
     h2 { font-size:28px; margin:0; }
-    .section-note { color:var(--muted); font-size:14px; margin:10px 0 0; }
-    .subhead { font-size:14px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:4px 0 17px; }
+    .subhead { font-size:15px; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); margin:4px 0 17px; }
     h3 { font-size:24px; margin:0 0 14px; }
     p { margin:0 0 17px; }
     .paper p { margin-bottom:0; }
     .agenda { margin-top:32px; padding-top:24px; border-top:1px solid var(--line); }
     .agenda p { margin-bottom:0; }
-    .entry { display:grid; grid-template-columns:1fr auto; gap:6px 20px; padding:0 0 20px; }
-    .entry strong { font-size:16px; font-weight:600; }
-    .entry .detail { grid-column:1; color:var(--muted); font-size:15px; }
-    .entry time { grid-column:2; grid-row:1; font-size:14px; color:var(--muted); white-space:nowrap; }
-    .cv-label { font-weight:600; font-size:16px; margin:3px 0 20px; }
-    .cv-label.second { border-top:1px solid var(--line); padding-top:23px; }
-    .teaching p { margin:0; }
-    footer { border-top:1px solid var(--line); padding:25px 0 38px; display:flex; justify-content:space-between; gap:20px; color:var(--muted); font-size:14px; }
+    footer { min-height:90px; background:var(--soft); border-top:1px solid var(--line); }
     @media(max-width:760px) {
       .wrap { padding:0 24px; }
       .top { min-height:110px; align-items:flex-start; justify-content:center; flex-direction:column; gap:12px; padding:19px 0; }
       nav { gap:24px; }
-      .intro { grid-template-columns:1fr; gap:30px; padding:48px 0 38px; }
+      .intro { grid-template-columns:1fr; gap:30px; padding:38px 0 44px; }
+      .portrait { width:220px; max-width:100%; margin:0; }
       h1 { font-size:43px; }
-      aside { border-left:0; padding:20px 0 0; border-top:1px solid var(--line); margin:0; }
-      aside ul { display:flex; gap:8px 22px; flex-wrap:wrap; }
-      aside li { margin:0; }
-      .place { margin-top:15px; }
-      section.content { grid-template-columns:1fr; gap:24px; padding:31px 0 35px; }
+      .research-page,.teaching-page { padding:38px 0 44px; }
+      .research-page h1,.teaching-page h1 { font-size:34px; margin-bottom:28px; }
+      .teaching-entry { flex-direction:column; gap:8px; }
       h3 { font-size:23px; }
-      footer { flex-direction:column; gap:6px; }
     }
-    @media(max-width:390px) { .entry { grid-template-columns:1fr; } .entry time { grid-column:1; grid-row:auto; } }
     @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
-    @media print { .skip,nav { display:none; } .wrap { max-width:none; padding:0; } .intro { padding:25px 0; } section.content { break-inside:avoid; padding:24px 0; } footer { padding:15px 0; } }
+    @media print { .skip,nav,footer { display:none; } .wrap { max-width:none; padding:0; } .intro,.research-page,.teaching-page { padding:25px 0; } }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap top">
-      <a class="name" href="#home">Shuangcen Li</a>
+      <a class="name" href="#home">Shuangcen LI (李双岑)</a>
       <nav aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#research">Research</a><a href="#cv">CV</a><a href="#teaching">Teaching</a>
+        <a href="#home" aria-current="page">Home</a><a href="#research">Research</a><a href="#teaching">Teaching</a>
       </nav>
     </div>
   </header>
   <main id="main" class="wrap">
-    <section class="intro" id="home" aria-labelledby="intro-title">
-      <div>
-        <p class="eyebrow">University of Tokyo</p>
-        <h1 id="intro-title">Shuangcen Li</h1>
-        <p class="role">PhD student in Economics<br>Graduate School of Economics</p>
-        <p class="bio">I am a PhD student in Economics at the University of Tokyo, advised by Professor Taiji Furusawa. My research focuses on international trade, production networks, and multinational production. I am interested in how trade frictions and technology shape production across countries and affect welfare.</p>
-        <p style="margin-top:22px;margin-bottom:0"><a href="mailto:shuangcen1125@gmail.com">shuangcen1125@gmail.com</a></p>
+    <section class="intro" id="home" data-page aria-labelledby="intro-title">
+      <figure class="portrait">
+        <img src="homepage-photo3.jpg" alt="Portrait of Shuangcen LI" width="1083" height="1485">
+      </figure>
+      <div class="profile">
+        <h1 id="intro-title">Shuangcen LI</h1>
+        <p class="role">PhD candidate in Economics<br>Graduate School of Economics, University of Tokyo</p>
+        <p class="bio">I am supervised by <span class="advisor-name">Professor Taiji Furusawa</span>. My research interests lie in international trade, production networks, and multinational production.</p>
+        <p class="contact">Please feel free to contact me at <a href="mailto:shuangcen9171@g.ecc.u-tokyo.ac.jp">shuangcen9171@g.ecc.u-tokyo.ac.jp</a>.</p>
+        <div class="profile-links">
+          <a class="cv-link" href="Shuangcen_Li_CV.pdf" type="application/pdf" target="_blank" rel="noopener">CV (PDF)</a>
+        </div>
       </div>
-      <aside aria-label="Research interests">
-        <h2>Research interests</h2>
-        <ul><li>International trade</li><li>Production networks</li><li>Multinational production</li><li>Automation and technology diffusion</li></ul>
-        <p class="place">Tokyo, Japan</p>
-      </aside>
     </section>
-    <section class="content" id="research" aria-labelledby="research-title">
-      <div><h2 id="research-title">Research</h2></div>
-      <div>
+    <section class="research-page" id="research" data-page aria-labelledby="research-title" hidden>
+      <h1 id="research-title">Research</h1>
+      <div class="research-body">
         <article class="paper">
           <p class="subhead">Working paper</p>
           <h3>Barriers and Bridges: The Welfare Impact of the Belt and Road Initiative</h3>
@@ -108,22 +109,35 @@
         </div>
       </div>
     </section>
-    <section class="content" id="cv" aria-labelledby="cv-title">
-      <div><h2 id="cv-title">CV</h2><p class="section-note">Selected background</p></div>
-      <div>
-        <p class="cv-label">Education</p>
-        <div class="entry"><strong>PhD in Economics</strong><time>2023–present</time><span class="detail">University of Tokyo<br>Advisor: Professor Taiji Furusawa</span></div>
-        <div class="entry"><strong>Master’s degree in Economics</strong><span class="detail">University of Tokyo<br>UTokyo International Program in Economics</span></div>
-        <div class="entry"><strong>Bachelor’s degree</strong><span class="detail">Xi’an Jiaotong University</span></div>
-        <p class="cv-label second">Research experience</p>
-        <div class="entry"><strong>Research Assistant</strong><time>2025–present</time><span class="detail">Research Institute of Economy, Trade and Industry (RIETI)</span></div>
-      </div>
+    <section class="teaching-page" id="teaching" data-page aria-labelledby="teaching-title" hidden>
+      <h1 id="teaching-title">Teaching</h1>
+      <article class="teaching-entry">
+        <div><h2>Teaching Assistant</h2><p>The University of Tokyo</p></div>
+        <p class="teaching-period">2025–present</p>
+      </article>
     </section>
-    <section class="content teaching" id="teaching" aria-labelledby="teaching-title">
-      <div><h2 id="teaching-title">Teaching</h2></div>
-      <div class="entry"><strong>Teaching Assistant</strong><time>2025–present</time><span class="detail">University of Tokyo</span></div>
-    </section>
-    <footer><span>Shuangcen Li · University of Tokyo</span><a href="#home">Back to top</a></footer>
   </main>
+  <footer aria-hidden="true"></footer>
+
+<script>
+function showPage() {
+  var requestedPage = window.location.hash.slice(1);
+  var page = requestedPage === 'research' || requestedPage === 'teaching' ? requestedPage : 'home';
+  document.querySelectorAll('[data-page]').forEach(function(section) {
+    section.hidden = section.id !== page;
+  });
+  document.querySelectorAll('nav a').forEach(function(link) {
+    if (link.getAttribute('href') === '#' + page) {
+      link.setAttribute('aria-current', 'page');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  });
+}
+window.addEventListener('hashchange', showPage);
+showPage();
+
+</script>
 </body>
 </html>
+
