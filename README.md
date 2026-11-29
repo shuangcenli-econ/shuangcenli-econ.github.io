@@ -22,7 +22,7 @@ push --check                   # 只生成并检查网页
 push --dry-run                 # 检查网页及 GitHub 推送权限，不发布
 ```
 
-继续编辑原来的预览文件即可；`index.html` 是自动生成的。当前照片为 `homepage-photo3.jpg`。添加 CV 时，将 `Shuangcen_Li_CV.pdf` 放在项目根目录，下一次 `push` 会自动提交它。
+继续编辑原来的预览文件即可；`index.html` 是自动生成的。当前照片为 `homepage-photo3.jpg`。主页的 CV 链接指向 `CV/Shuangcen_Li_CV.pdf`；更新 CV 时，从 `CV/main.tex` 重新生成这份 PDF，下一次 `push` 会自动将它一起上传。
 
 GitHub CLI 安装在本地的 `.tools/gh/bin/gh`，凭据使用系统安全存储；工具目录和未使用的照片版本不上传。
 
